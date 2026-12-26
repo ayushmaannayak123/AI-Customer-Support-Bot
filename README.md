@@ -49,7 +49,7 @@ Conversation Memory (SQLite)
 Final Response
 ```
 
-A graphical representation of the workflow is available in **Workflow diagram.png**.
+![Workflow diagram](Workflow%20diagram.png)
 
 ---
 
@@ -70,7 +70,7 @@ A graphical representation of the workflow is available in **Workflow diagram.pn
 ## Project Structure
 
 ```
-CustomerSupportBot/
+AI-Customer-Support-Bot/
 │
 ├── agents/                 # Department-specific agents
 │   ├── sales.py
@@ -150,8 +150,8 @@ The chatbot retrieves the earlier conversation from the database and incorporate
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd CustomerSupportBot
+git clone https://github.com/ayushmaannayak123/AI-Customer-Support-Bot.git
+cd AI-Customer-Support-Bot
 ```
 
 ### 2. Create a virtual environment
@@ -198,11 +198,7 @@ Start the Ollama server:
 ollama serve
 ```
 
-### 5. Configure environment variables
-
-Create a `.env` file in the project root and add the required API keys or configuration variables if applicable.
-
-### 6. Run the application
+### 5. Run the application
 
 ```bash
 python app.py
